@@ -74,3 +74,5 @@ This repo uses Git LFS to store large files, please use that when pulling.
 
     Where 192.168.X.X is the IP address of the computer running the
     FastDDS discovery server
+
+4.  Repeat on the other computer with the IP addresses inverted
