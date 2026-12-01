@@ -93,6 +93,7 @@ class ImagePredictorSubscriber(Node):
   def listener_callback(self, data):
     # Ignore predictor images if the robot is tilted too much
     if abs(self.pitch) > 0.06 or abs(self.roll) > 0.06:
+        print("Ignored: (RP) ", self.pitch, ' ', self.roll)
         return
 
     self.pose_msg = Float32MultiArray()

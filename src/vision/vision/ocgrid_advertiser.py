@@ -144,6 +144,7 @@ class OCGridAdvertiser(Node):
     def ugv_callback(self, msg):
         if (msg is not None):
             self.ugv_live = True
+            self.destroy_subscription(self.ugv_position_sub)
 
 # Get robot pose (NED) and orientation (RPY)
     def pose_callback(self, msg):
@@ -319,7 +320,7 @@ class OCGridAdvertiser(Node):
         #--- find percentage difference based on number of pixels that are not zero ---
         percentage = (np.count_nonzero(res))/ res.size
 
-        print(percentage)
+        print('previous img similarity %: ', percentage)
         
         return percentage < 0.3
 
