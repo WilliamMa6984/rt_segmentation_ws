@@ -27,6 +27,9 @@ runVision - runs U-Net semantic segmentation predictor on camera frames (https:/
 
 runUGV - runs UGV mission from ~/Software/qut_uas_ws/src/uas_gazebo_sim; records UGV global position via ROS2 bag
 
+### Other bash scripts
+Example setup and scripts for the initialisation of the environment and for the .bashrc file can be found in docs/examples
+
 ## Branches
 Main:
   - run scripts for vision, UAV control, and camera streaming (to secondary computer for HITL)
