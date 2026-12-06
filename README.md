@@ -9,6 +9,9 @@ streamer - Compressed image transport for distributed ROS2 nodes
 
 offboard_control - UAV control and pathing nodes
 
+### Other packages
+uas_gazebo_sim - (https://github.com/saef-uas/uas_gazebo_sim/tree/dev/william), UGV moss avoidance mission branch
+
 ## Run scripts
 run - executes everything (SITL)
 
@@ -34,6 +37,18 @@ HITL:
 # Setup
 ## Git pull
 This repo uses Git LFS to store large files, please use that when pulling.
+
+## Simulator Setup
+Either copy aspa135_m3 world and gz_x500_segment_cam_down airframe models to PX4 install folder and run the PX4-gz simulator from there, or clone from modified PX4 repos:
+- https://github.com/WilliamMa6984/PX4-Autopilot
+- https://github.com/WilliamMa6984/PX4-gazebo-models
+Or start sim from uas_gazebo_sim repo (TODO)
+
+### UGV mission spawn points
+Change UGV spawn location in `load_ugv_moss_mission.sh` line 37
+Change target location (manequin target spawn) in `target_position_manual.py` line 53
+Change initial UGV start location in `parameters.h` (start nearby target location to ensure prompt UAV response)
+
 
 ## Distributed ROS2
 1.  On Ubuntu, add 'allow' rules for both machines' UFW (firewall):
